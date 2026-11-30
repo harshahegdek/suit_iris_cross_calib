@@ -38,7 +38,7 @@ N_TRY = 3
 RETRY_DELAY = 30
 
 # Replace with your registered JSOC email address
-JSOC_EMAIL = "243803@sdmcujire.in"
+JSOC_EMAIL = "your_email@doman.name"
 
 SUIT_RE = re.compile(
     r"_(\d{4}-\d{2}-\d{2})T(\d{2})\.(\d{2})\.(\d{2})\.\d+_[^_]*NB0(\d)\.fits$"
