@@ -1,0 +1,88 @@
+/home/harsha/pyven/iris/lib/python3.12/site-packages/irispy/utils/utils.py:171: RuntimeWarning: invalid value encountered in sqrt
+  np.sqrt((data * unit).to(u.photon).value + readout_noise.to(u.photon).value ** 2),
+/home/harsha/pyven/iris/lib/python3.12/site-packages/irispy/utils/utils.py:171: RuntimeWarning: invalid value encountered in sqrt
+  np.sqrt((data * unit).to(u.photon).value + readout_noise.to(u.photon).value ** 2),
+/home/harsha/pyven/iris/lib/python3.12/site-packages/irispy/utils/utils.py:171: RuntimeWarning: invalid value encountered in sqrt
+  np.sqrt((data * unit).to(u.photon).value + readout_noise.to(u.photon).value ** 2),
+/home/harsha/pyven/iris/lib/python3.12/site-packages/erfa/core.py:133: ErfaWarning: ERFA function "utctai" yielded 1 of "dubious year (Note 3)"
+  warn(f'ERFA function "{func_name}" yielded {wmsg}', ErfaWarning)
+WARNING: SunpyUserWarning: rsun mismatch detected: HMI continuum 2025-04-03 19:08:45.rsun_meters=696000000.0 m;  2025-04-03 19:08:34.rsun_meters=695700000.0 m. This might cause unexpected results during reprojection. [sunpy.map.mapbase]
+WARNING: SunpyUserWarning: rsun mismatch detected: HMI continuum 2025-04-03 19:08:45.rsun_meters=696000000.0 m;  2025-04-03 19:08:34.rsun_meters=695700000.0 m. This might cause unexpected results during reprojection. [sunpy.map.mapbase]
+WARNING: SunpyUserWarning: rsun mismatch detected: AIA 1600.0 Angstrom 2025-04-03 19:07:26.rsun_meters=696000000.0 m;  2025-04-03 19:08:34.rsun_meters=695700000.0 m. This might cause unexpected results during reprojection. [sunpy.map.mapbase]
+WARNING: SunpyUserWarning: rsun mismatch detected: AIA 1600.0 Angstrom 2025-04-03 19:07:26.rsun_meters=696000000.0 m;  2025-04-03 19:08:34.rsun_meters=695700000.0 m. This might cause unexpected results during reprojection. [sunpy.map.mapbase]
+WARNING: SunpyUserWarning: rsun mismatch detected: HMI continuum 2025-04-03 19:08:45.rsun_meters=696000000.0 m;  2025-04-03 19:08:34.rsun_meters=695700000.0 m. This might cause unexpected results during reprojection. [sunpy.map.mapbase]
+WARNING: SunpyUserWarning: rsun mismatch detected: AIA 1600.0 Angstrom 2025-04-03 19:07:26.rsun_meters=696000000.0 m;  2025-04-03 19:08:34.rsun_meters=695700000.0 m. This might cause unexpected results during reprojection. [sunpy.map.mapbase]
+WARNING: SunpyUserWarning: rsun mismatch detected: HMI magnetogram 2025-04-03 19:07:15.rsun_meters=696000000.0 m;  2025-04-03 19:08:34.rsun_meters=695700000.0 m. This might cause unexpected results during reprojection. [sunpy.map.mapbase]
+WARNING: VerifyWarning: Invalid 'BLANK' keyword in header.  The 'BLANK' keyword is only applicable to integer data, and will be ignored in this HDU. [astropy.io.fits.hdu.image]
+===== AR 14046  NB03  2025-04-03 19:08:34  |  IRIS iris_l2_20250403_101009_3485201977_raster_t000_r00000.fits
+effective area: /harsha/SUIT/nb3/harsha/IRIS_Data/NB3_eff_outband_fix.txt
+FWHM = 4.547 A, centre = 2796.493 A
+INFO: uncertainty should have attribute uncertainty_type. [astropy.nddata.nddata]
+INFO: uncertainty should have attribute uncertainty_type. [astropy.nddata.nddata]
+INFO: uncertainty should have attribute uncertainty_type. [astropy.nddata.nddata]
+INFO: uncertainty should have attribute uncertainty_type. [astropy.nddata.nddata]
+median rel. error: 0.003997019065819585
+NaN fraction     : 5.11%
+scale x 0.3499"/pix  y 0.6654"/pix  rot -0.2274 deg
+saved /harsha/SUIT/SUIT_IRIS_CROSS_CALIB/figures/new_analysis/14046_2025-04-03/LIKE_SUIT_NB3_weighted_2025-04-03T10:10:10.042.fits
+SUIT time 2025-04-03T19:08:34.336   IRIS time 2025-04-03T10:10:10.042
+  WARNING: PRNU_PCT = 0 -> PRNU residual not included
+SUIT gains {'E': 3.04, 'F': 3.09, 'G': 3.01, 'H': 2.95}, EXPTIME = 2.0 s
+  read sigma = 3.00 e-, dark D = 21.64 e-, scatter: box method, box std (e-) = [132.03  77.22 222.67 255.43] -> sigma_sc = 255.43 e-
+IRIS - SUIT dt = +8.97 h  -> rotation shift dTx +90.91 arcsec, dTy -0.47 arcsec
+hmi_ic   hmi.ic_45s.2025.04.03_19_09_45_TAI.continuum.fits  2025-04-03T19:08:45.400  dt = +11 s
+hmi_los  hmi.m_45s.20250403_190815_TAI.2.magnetogram.fits  2025-04-03T19:07:15.400  dt = -79 s
+aia1600  aia.lev1_uv_24s.2025-04-03T190728Z.1600.image_lev1.fits  2025-04-03T19:07:26.126  dt = -68 s
+IRIS Tx: 42.8331 arcsec to 155.514 arcsec   Ty: 92.6277 arcsec to 275.113 arcsec
+SUIT patch (271, 175), convolution patch (319, 223), 0.698 x 0.698 arcsec/px, PSF FWHM 8.0 px = 5.58"
+SUIT median rel. error: 0.010200820591273323
+
+SUIT spot centroid: x = 107.3, y = 157.0 px
+
+hmi_ic: centroid alignment
+  iter 0: error dx +3.88, dy -1.70 px
+  iter 1: error dx +0.03, dy +0.19 px
+  residual 0.19 px (0.13"), total shift = (+2.71", -1.19")
+
+aia1600: centroid alignment
+  iter 0: error dx +4.58, dy -3.41 px
+  iter 1: error dx +0.10, dy +0.25 px
+  residual 0.27 px (0.19"), total shift = (+3.20", -2.38")
+
+iris: centroid alignment
+  iter 0: error dx -3.12, dy -5.30 px
+  iter 1: error dx +0.28, dy -0.08 px
+  residual 0.29 px (0.20"), total shift = (-2.18", -3.70")
+
+Spot residual after alignment (SUIT grid, degraded):
+  hmi_ic   dx +0.03, dy +0.19 px
+  aia1600  dx +0.10, dy +0.25 px
+  iris     dx +0.28, dy -0.08 px
+
+Quiet-Sun field |B_LOS| < 20.0 G: 28048 px
+HMI-Ic deg : <I_QS> = 46124.202; umbra < 0.6, penumbra < 0.9
+AIA deg    : <I_QS> = 69.858, sigma_QS = 12.321, plage > 82.179 = 1.176 <I_QS>
+  qs       :  23229 px
+  plage    :  16597 px
+  penumbra :   2696 px
+  umbra    :    984 px
+  no class :   3919 px
+saved maps in /harsha/SUIT/SUIT_IRIS_CROSS_CALIB/figures/new_analysis/14046_2025-04-03/maps
+
+===== BCES fit: IRIS degraded (8 px Gaussian) (ivdeg)
+Umbra          984  0.919  m = 1.6679e+02 ± 2.3e+00   c = -1.3812e+05 ± 4.0e+03   σ_int = 2.601e+04
+Penumbra      2696  0.930  m = 2.2856e+02 ± 1.8e+00   c = -2.9458e+05 ± 6.8e+03   σ_int = 7.262e+04
+Sunspot       3680  0.970  m = 2.1613e+02 ± 9.4e-01   c = -2.4082e+05 ± 2.8e+03   σ_int = 6.408e+04
+Plage        14009  0.741  m = 2.1356e+02 ± 9.5e-01   c = -2.6579e+05 ± 6.7e+03   σ_int = 2.243e+05
+Quiet Sun    17861  0.728  m = 2.0939e+02 ± 1.3e+00   c = -2.0680e+05 ± 5.3e+03   σ_int = 1.447e+05
+Combined     35550  0.880  m = 2.0634e+02 ± 4.9e-01   c = -2.0355e+05 ± 2.2e+03   σ_int = 1.736e+05
+CALIBRATION (ivdeg): I_IRIS = (2.0634e+02 ± 4.9e-01) * SUIT[DN/s] - (2.0355e+05 ± 2.2e+03)
+
+===== BCES fit: IRIS resampled only (ivnat)
+Umbra          984  0.790  m = 1.7578e+02 ± 4.5e+00   c = -1.7651e+05 ± 7.7e+03   σ_int = 4.547e+04
+Penumbra      2696  0.809  m = 2.6147e+02 ± 3.2e+00   c = -4.3952e+05 ± 1.2e+04   σ_int = 1.391e+05
+Sunspot       3680  0.911  m = 2.3271e+02 ± 1.8e+00   c = -3.1260e+05 ± 5.2e+03   σ_int = 1.196e+05
+Plage        14019  0.604  m = 2.5398e+02 ± 1.4e+00   c = -5.2508e+05 ± 9.3e+03   σ_int = 3.363e+05
+Quiet Sun    17857  0.581  m = 2.4153e+02 ± 1.9e+00   c = -3.6302e+05 ± 7.6e+03   σ_int = 2.129e+05
+Combined     35556  0.796  m = 2.3281e+02 ± 7.7e-01   c = -3.4449e+05 ± 3.5e+03   σ_int = 2.570e+05
+CALIBRATION (ivnat): I_IRIS = (2.3281e+02 ± 7.7e-01) * SUIT[DN/s] - (3.4449e+05 ± 3.5e+03)
